@@ -1,96 +1,84 @@
 import { Card } from "@/components/ui/card";
-import { Badge } from "@/components/ui/badge";
-import { Calendar, MapPin } from "lucide-react";
 
-const ExperienceSection = () => {
-  const experiences = [
-    {
-      title: "Software Development Engineer II",
-      company: "LivePerson Inc.",
-      location: "Pune",
-      period: "June 2025 — Present",
-      description: "As a Lead Engineer at LivePerson Inc., I am responsible for monitoring SLA dashboards and service health to ensure system stability, while also reviewing and maintaining the Jira board to manage team priorities effectively. My role involves responding to requests for assistance, planning and reviewing releases, and contributing to coding tasks using Angular, Vue.js, and Nest.js. In addition, I manage server maintenance and oversee deployments, including configuring and orchestrating Kubernetes workloads in GCP to support scalable and reliable application delivery.",
-      technologies: ["Angular", "Vue.js", "Nest.js", "Kubernetes", "GCP", "Jira"]
-    },
-    {
-      title: "Technical Lead",
-      company: "Capita India Pvt Ltd",
-      location: "India",
-      period: "June 2019 — July 2025",
-      description: "Lead a team of developers and oversee technical projects at Capita India Pvt Ltd. Responsible for managing the development and implementation of software solutions. Collaborate with stakeholders to gather requirements and ensure timely delivery of projects. Utilize JavaScript, Git, SQL, and DevOps tools to optimize software development processes. Provide technical guidance and mentorship to team members. Continuously improve software development practices and stay updated with industry trends.",
-      technologies: ["JavaScript", "Git", "SQL", "DevOps", "Team Leadership"]
-    },
-    {
-      title: "Senior Software Developer",
-      company: "Ingram Micro SSC Pvt Ltd",
-      location: "India",
-      period: "September 2018 — June 2019",
-      description: "Contributed to the development of software solutions at Ingram Micro SSC Pvt Ltd as a Senior Software Developer. Collaborated with cross-functional teams to deliver high-quality software products. Utilized JavaScript, Git, SQL, and DevOps tools to develop and maintain software applications. Participated in the full software development lifecycle from requirements gathering to deployment. Worked on optimizing software performance and ensuring adherence to coding standards. Mentored junior developers and provided technical assistance to team members.",
-      technologies: ["JavaScript", "Git", "SQL", "DevOps", "Mentoring"]
-    },
-    {
-      title: "Senior Software Developer",
-      company: "NeoSoft Technologies",
-      location: "India",
-      period: "July 2016 — September 2018",
-      description: "Worked as a Senior Software Developer at NeoSoft Technologies. Developed and maintained software applications using JavaScript, Git, SQL, and DevOps tools. Collaborated with cross-functional teams to gather requirements and deliver high-quality software solutions. Participated in code reviews and provided technical guidance to junior developers. Contributed to optimizing software performance and ensuring adherence to coding standards. Stayed updated with the latest software development trends and technologies.",
-      technologies: ["JavaScript", "Git", "SQL", "DevOps", "Code Review"]
-    }
-  ];
+const entries = [
+  {
+    heading: "LivePerson Inc.",
+    role: "SDE III",
+    period: "December 2023 – Present",
+    details: [
+      "Develop and maintain full-stack services and applications using Node.js, Nest.js and modern JavaScript frameworks, contributing across implementation, testing, review, deployment and production/service maintenance.",
+      "Write and maintain automated test cases, participate in code reviews, and promote maintainable engineering practices and code quality.",
+      "Mentor junior engineers, collaborate with team members and stakeholders, and contribute to sprint ceremonies and delivery planning.",
+      "Apply AI-assisted software engineering workflows using Claude Code, MCP and task-specific skills: translate Jira descriptions into implementation, generate test cases, conduct local code reviews, and assist with commit and GitLab merge-request creation.",
+      "Use GitLab Duo to support merge-request code reviews and strengthen review coverage.",
+      "Work with containerized and cloud-native environments, including Docker, Kubernetes and Helm, with exposure to GCP and Azure."
+    ]
+  },
+  {
+    heading: "Digit88 Technologies",
+    role: "",
+    period: "September 2021 – December 2023",
+    details: [
+      "Led the development and enhancement of enterprise-grade applications using Node.js and modern JavaScript frameworks, contributing to scalable backend services and frontend application capabilities.",
+      "Designed, developed and maintained microservices-based applications, focusing on maintainability, scalability and reliable service integration.",
+      "Contributed to technical design decisions, implementation planning and engineering best practices across the development lifecycle.",
+      "Conducted code reviews, provided technical guidance to team members and promoted clean coding standards and software quality.",
+      "Collaborated with cross-functional stakeholders to translate business requirements into technical solutions and deliver production-ready features.",
+      "Contributed to automated testing, deployment activities and ongoing application maintenance to ensure reliable software delivery."
+    ]
+  },
+  {
+    heading: "Capita India",
+    role: "",
+    period: "October 2017 – September 2021",
+    details: [
+      "Contributed to enterprise web application delivery using JavaScript, React, Next.js and Node.js, with cloud services and API-driven architectures.",
+      "Worked on modular frontend architecture, multi-tenant applications, authentication and authorization integrations, and GraphQL/API layers.",
+      "Contributed to real-time and event-driven application capabilities, performance optimization, and maintainable frontend/backend solutions."
+    ]
+  },
+  {
+    heading: "Cuelogic Technologies Pvt. Ltd.",
+    role: "",
+    period: "August 2016 – October 2017",
+    details: [
+      "Designed and developed Node.js-based microservices for a sophisticated customer data collection and analytics platform serving a major hotel booking company.",
+      "Built backend services to collect and process customer interaction data, enabling deeper insights into customer behaviour and transaction patterns.",
+      "Leveraged WebRTC and browser fingerprinting techniques to capture customer interaction signals and generate detailed behavioural analytics.",
+      "Developed backend components to track customer transactions and support data-driven analysis of customer journeys.",
+      "Focused on building scalable, modular microservices to support data collection and analytics requirements."
+    ]
+  },
+  {
+    heading: "DrmHope Software",
+    role: "",
+    period: "May 2013 – May 2016",
+    details: [
+      "Contributed to the design and development of a Hospital Management System (HMS) from the ground up, participating in building core application functionality.",
+      "Developed multiple inpatient and ambulatory care modules, including patient registration, laboratory management and radiology test recording.",
+      "Contributed to building an integrated healthcare application supporting patient information management and clinical operational workflows."
+    ]
+  }
+];
 
-  return (
-    <section data-section="experience" className="py-16">
-      <div className="container mx-auto px-4">
-        <div className="mx-auto max-w-4xl">
-          <h2 className="mb-8 text-center text-3xl font-bold text-primary">Professional Experience</h2>
-          
-          <div className="space-y-4">
-            {experiences.map((exp, index) => (
-              <div 
-                key={index}
-                style={{ 
-                  pageBreakInside: 'avoid',
-                  breakInside: 'avoid',
-                  pageBreakBefore: index === 0 ? 'auto' : 'avoid'
-                }}
-              >
-                <Card className="p-5 shadow-soft">
-                  <div className="mb-2.5 flex flex-col gap-2 md:flex-row md:items-start md:justify-between">
-                    <div>
-                      <h3 className="text-base font-bold text-primary">{exp.title}</h3>
-                      <p className="text-sm font-semibold text-foreground">{exp.company}</p>
-                    </div>
-                    <div className="text-xs text-muted-foreground whitespace-nowrap">
-                      <div className="flex items-center gap-1.5">
-                        <Calendar className="h-3.5 w-3.5" />
-                        {exp.period}
-                      </div>
-                      <div className="flex items-center gap-1.5 mt-1">
-                        <MapPin className="h-3.5 w-3.5" />
-                        {exp.location}
-                      </div>
-                    </div>
-                  </div>
-                  
-                  <p className="mb-2.5 text-muted-foreground leading-relaxed text-sm" style={{ maxWidth: '100%' }}>
-                    {exp.description}
-                  </p>
-                  
-                  <div className="flex flex-wrap gap-1">
-                    {exp.technologies.map((tech) => (
-                      <Badge key={tech} variant="outline" className="text-xs px-1.5 py-0.5">
-                        {tech}
-                      </Badge>
-                    ))}
-                  </div>
-                </Card>
-              </div>
-            ))}
-          </div>
-        </div>
+const ExperienceSection = () => (
+  <section className="py-16">
+    <div className="container mx-auto max-w-4xl px-4">
+      <h2 className="mb-8 text-center text-3xl font-bold text-primary">Professional Experience</h2>
+      <div className="grid gap-6">
+        {entries.map(({ heading, role, period, details }) => (
+          <Card key={heading} className="break-inside-avoid p-6 shadow-soft">
+            <h3 className="text-lg font-semibold text-primary">{heading}</h3>
+            {role && <p className="font-medium text-foreground">{role}</p>}
+            <p className="text-sm text-muted-foreground">{period}</p>
+            <ul className="mt-3 list-disc space-y-2 pl-5 text-sm leading-relaxed text-muted-foreground">
+              {details.map((detail) => <li key={detail}>{detail}</li>)}
+            </ul>
+          </Card>
+        ))}
       </div>
-    </section>
-  );
-};
+    </div>
+  </section>
+);
 
 export default ExperienceSection;

@@ -1,16 +1,7 @@
-import { MapPin, Mail, Phone, ExternalLink, Linkedin, Download } from "lucide-react";
+import { Mail, Phone, ExternalLink, Linkedin, Download } from "lucide-react";
 import profileImage from "@/assets/Profile-2.jpeg";
 
 const ResumeHeader = () => {
-  const handleDownload = () => {
-    // Create an anchor element and trigger the download
-    const link = document.createElement('a');
-    link.href = '/AdityaChitmitwarResume.pdf';
-    link.download = 'AdityaChitmitwarResume.pdf';
-    document.body.appendChild(link);
-    link.click();
-    document.body.removeChild(link);
-  };
   return (
     <section className="relative overflow-hidden bg-gradient-primary py-16 md:py-24">
       <div className="container mx-auto px-4">
@@ -20,10 +11,10 @@ const ResumeHeader = () => {
             <div className="animate-scale-in flex-shrink-0">
               <div className="relative">
                 <div className="h-48 w-48 overflow-hidden rounded-full border-4 border-white/20 shadow-strong md:h-56 md:w-56">
-                  <img 
-                    src={profileImage} 
-                    alt="Aditya Chitmitwar - Senior Software Engineer"
-                    className="h-full w-full object-cover transition-transform duration-300 hover:scale-110"
+                  <img
+                    src={profileImage}
+                    alt="Gaurav Satish Chauriya"
+                    className=" w-full object-cover transition-transform duration-300 hover:scale-110"
                   />
                 </div>
                 <div className="absolute -bottom-2 -right-2 rounded-full bg-white/20 p-3 backdrop-blur-sm">
@@ -35,47 +26,44 @@ const ResumeHeader = () => {
             {/* Content */}
             <div className="flex-1 text-center md:text-left animate-fade-up">
               <h1 className="mb-4 text-4xl font-bold tracking-tight md:text-5xl lg:text-6xl">
-                ADITYA CHITMITWAR
+                GAURAV SATISH CHAURIYA
               </h1>
               <div className="mb-6 text-xl md:text-2xl font-medium opacity-90">
-                Senior Software Engineer
+                Software Engineer | Full-Stack &amp; AI-Driven Engineering
               </div>
-              
+
               <div className="mb-8 flex flex-wrap justify-center gap-4 text-sm md:justify-start md:text-base">
-                <div className="flex items-center gap-2">
-                  <MapPin className="h-4 w-4" />
-                  Pune, India
-                </div>
-                <div className="flex items-center gap-2">
+                <a href="mailto:chauriyagaurav@gmail.com" className="flex items-center gap-2 hover:underline">
                   <Mail className="h-4 w-4" />
-                  achitmitwar@gmail.com
-                </div>
-                <div className="flex items-center gap-2">
+                  chauriyagaurav@gmail.com
+                </a>
+                <a href="tel:+919579974439" className="flex items-center gap-2 hover:underline">
                   <Phone className="h-4 w-4" />
-                  +91 91562 42019
-                </div>
+                  +91 95799 74439
+                </a>
               </div>
 
               <div className="flex flex-wrap justify-center gap-3 md:justify-start">
-                <button 
-                  onClick={handleDownload}
+                <a
+                  href={`${import.meta.env.BASE_URL}Gaurav_Satish_Chauriya_Resume.pdf`}
+                  download
                   className="flex items-center gap-2 rounded-lg bg-white/10 px-4 py-2 text-sm font-medium transition-all hover:bg-white/20 hover:scale-105 border border-white/20"
                 >
                   <Download className="h-4 w-4" />
                   Download PDF
-                </button> 
-                <a 
-                  href="https://achitmitwar.github.io" 
-                  target="_blank" 
+                </a>
+                <a
+                  href="https://github.com/chauriya"
+                  target="_blank"
                   rel="noopener noreferrer"
                   className="flex items-center gap-2 rounded-lg bg-white/10 px-4 py-2 text-sm font-medium transition-all hover:bg-white/20 hover:scale-105"
                 >
                   <ExternalLink className="h-4 w-4" />
-                  Portfolio
+                  GitHub
                 </a>
-                <a 
-                  href="https://linkedin.com/in/aditya-chitmitwar" 
-                  target="_blank" 
+                <a
+                  href="https://linkedin.com/in/gaurav-chauriya/"
+                  target="_blank"
                   rel="noopener noreferrer"
                   className="flex items-center gap-2 rounded-lg bg-white/10 px-4 py-2 text-sm font-medium transition-all hover:bg-white/20 hover:scale-105"
                 >

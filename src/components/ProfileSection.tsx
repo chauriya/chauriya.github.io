@@ -1,40 +1,58 @@
 import { Card } from "@/components/ui/card";
 
-const ProfileSection = () => {
-  return (
-    <section className="py-16">
-      <div className="container mx-auto px-4">
-        <div className="mx-auto max-w-4xl">
-          <Card className="p-8 shadow-medium">
-            <h2 className="mb-6 text-3xl font-bold text-primary">Professional Profile</h2>
-            <div className="space-y-4 text-muted-foreground leading-relaxed">
-              <p>
-                <strong className="text-foreground">12+ years of experience</strong> in full-stack web development with expertise in JavaScript,
-                Node.js, React, Vue.js, Angular, GraphQL, REST APIs, and databases (MySQL,
-                PostgreSQL, MongoDB).
-              </p>
-              <p>
-                <strong className="text-foreground">Proficient in</strong> Elasticsearch, Docker & Kubernetes deployments, CI/CD pipelines,
-                and cloud platforms (Azure DevOps, AWS, GCP).
-              </p>
-              <p>
-                <strong className="text-foreground">Strong background in</strong> automated testing (Cypress, Nightwatch, Jest, Mocha, Chai,
-                Postman, JMeter).
-              </p>
-              <p>
-                <strong className="text-foreground">Experienced in</strong> design patterns, scalable architectures, and server administration
-                with a focus on quality and timely delivery.
-              </p>
-              <p>
-                <strong className="text-foreground">Excellent</strong> problem-solving, leadership, and communication skills with proven
-                ability to translate requirements into effective solutions.
-              </p>
-            </div>
-          </Card>
+const coreStrengths = [
+  {
+    title: "Engineering leadership",
+    description: "Technical guidance, code reviews, mentoring, sprint ceremonies"
+  },
+  {
+    title: "Backend & APIs",
+    description: "Node.js, NestJS, Express.js, REST, GraphQL, microservices"
+  },
+  {
+    title: "Frontend",
+    description: "JavaScript, TypeScript, React, Vue"
+  },
+  {
+    title: "AI-enabled engineering",
+    description: "Claude Code, MCP, task-specific skills, GitLab Duo, LLM integrations"
+  },
+  {
+    title: "AI application building",
+    description: "OpenAI, Gemini models; Supabase vector database; n8n workflows"
+  },
+  {
+    title: "Cloud & platform",
+    description: "GCP, Azure, Docker, Kubernetes, Helm"
+  },
+  {
+    title: "Quality & delivery",
+    description: "Jest, Playwright, automated testing, CI/CD, GitLab, deployment and service maintenance"
+  }
+];
+
+const ProfileSection = () => (
+  <section className="py-16">
+    <div className="container mx-auto max-w-4xl px-4">
+      <Card className="p-8 shadow-medium">
+        <h2 className="mb-6 text-3xl font-bold text-primary">Professional Summary</h2>
+        <div className="space-y-4 leading-relaxed text-muted-foreground">
+          <p>Full-stack software engineer with 13+ years of experience building and maintaining web applications and backend services, with deep hands-on expertise in Node.js and the JavaScript ecosystem. Experienced across React, Vue, Next.js and NestJS, microservices, API development, cloud platforms and container orchestration.</p>
+          <p>Combines practical engineering leadership—including code reviews, mentoring, testing, sprint participation and service operations—with AI-enabled software delivery.</p>
+          <p>Uses Claude Code with MCP and task-specific skills to support Jira-driven implementation, test creation, local reviews and GitLab merge-request workflows, alongside GitLab Duo for merge-request reviews. Has also integrated LLM APIs/models, Supabase vector storage and n8n-based AI workflows in personal project work.</p>
         </div>
-      </div>
-    </section>
-  );
-};
+        <h3 className="mb-4 mt-8 text-xl font-semibold text-foreground">Core Strengths</h3>
+        <dl className="grid gap-4 sm:grid-cols-2">
+          {coreStrengths.map(({ title, description }) => (
+            <div key={title}>
+              <dt className="font-semibold text-foreground">{title}</dt>
+              <dd className="text-sm text-muted-foreground">{description}</dd>
+            </div>
+          ))}
+        </dl>
+      </Card>
+    </div>
+  </section>
+);
 
 export default ProfileSection;

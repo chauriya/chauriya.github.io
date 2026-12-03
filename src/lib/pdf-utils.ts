@@ -56,16 +56,16 @@ export const downloadResumeAsPDF = async () => {
     // A4 measurements in points (72 points per inch)
     const pageWidth = 595.28; // A4 width in points
     const pageHeight = 841.89; // A4 height in points
-    
+
     // Calculate margins
     const margin = 40; // points
     const contentWidth = pageWidth - (2 * margin);
     const contentHeight = pageHeight - (2 * margin);
-    
+
     // Calculate scale to fit width while maintaining aspect ratio
     const scale = contentWidth / canvas.width;
     const scaledHeight = canvas.height * scale;
-    
+
     const pdf = new jsPDF({
       orientation: 'portrait',
       unit: 'pt',
@@ -100,7 +100,7 @@ export const downloadResumeAsPDF = async () => {
     document.body.classList.remove('generating-pdf');
 
     // Save with formatted name
-    pdf.save('Aditya_Chitmitwar_Resume.pdf');
+    pdf.save('Gaurav_Satish_Chauriya_Resume.pdf');
   } catch (error) {
     console.error('Error generating PDF:', error);
     alert('Error generating PDF. Please try again.');
