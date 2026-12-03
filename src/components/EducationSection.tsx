@@ -1,4 +1,4 @@
-import { Card } from "@/components/ui/card";
+import { GraduationCap } from "lucide-react";
 
 const education = [
   { degree: "Master of Computer Applications (MCA)", period: "August 2010 – May 2013" },
@@ -6,18 +6,19 @@ const education = [
 ];
 
 const EducationSection = () => (
-  <section className="bg-gradient-accent py-16">
-    <div className="container mx-auto max-w-4xl px-4">
-      <h2 className="mb-8 text-center text-3xl font-bold text-primary">Education</h2>
-      <div className="grid gap-6 md:grid-cols-2">
-        {education.map(({ degree, period }) => (
-          <Card key={degree} className="p-6 shadow-soft">
-            <h3 className="text-lg font-semibold text-primary">{degree}</h3>
-            <p className="font-medium text-foreground">Nagpur University</p>
-            <p className="mt-2 text-sm text-muted-foreground">{period}</p>
-          </Card>
-        ))}
-      </div>
+  <section id="education" className="resume-section" aria-labelledby="education-title">
+    <h2 id="education-title">Education</h2>
+    <div className="resume-grid">
+      {education.map(({ degree, period }) => (
+        <article key={degree} className="resume-panel education-panel">
+          <GraduationCap className="panel-icon" size={24} aria-hidden="true" />
+          <div>
+            <h3>{degree}</h3>
+            <p>Nagpur University</p>
+            <p className="resume-date">{period}</p>
+          </div>
+        </article>
+      ))}
     </div>
   </section>
 );

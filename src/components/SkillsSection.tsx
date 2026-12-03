@@ -1,5 +1,4 @@
-import { Card } from "@/components/ui/card";
-import { Badge } from "@/components/ui/badge";
+import { Blocks, Cloud, Database, Network, Sparkles, Terminal } from "lucide-react";
 
 const skillCategories = [
   {
@@ -63,45 +62,33 @@ const skillCategories = [
       "GraphQL",
       "Jest",
       "Playwright",
-      "automated testing",
-      "code review",
+      "Automated testing",
+      "Code review",
       "Agile/Scrum"
     ]
   }
 ];
 
-const SkillsSection = () => {
+const skillIcons = [Terminal, Blocks, Sparkles, Database, Cloud, Network];
 
-  return (
-    <section className="bg-gradient-secondary py-16">
-      <div className="container mx-auto px-4">
-        <div className="mx-auto max-w-4xl">
-          <h2 className="mb-12 text-center text-3xl font-bold text-primary">Technical Skills</h2>
-
-          <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
-            {skillCategories.map((category, index) => (
-              <Card key={category.title} className="p-6 shadow-soft animate-fade-up" style={{ animationDelay: `${index * 0.1}s` }}>
-                <h3 className="mb-4 text-lg font-semibold text-foreground">
-                  {category.title}
-                </h3>
-                <div className="flex flex-wrap gap-2">
-                  {category.skills.map((skill) => (
-                    <Badge
-                      key={skill}
-                      variant="secondary"
-                      className="text-xs hover:bg-primary hover:text-primary-foreground transition-colors"
-                    >
-                      {skill}
-                    </Badge>
-                  ))}
-                </div>
-              </Card>
-            ))}
-          </div>
-        </div>
-      </div>
-    </section>
-  );
-};
+const SkillsSection = () => (
+  <section id="skills" className="resume-section" aria-labelledby="skills-title">
+    <h2 id="skills-title">Technical Skills</h2>
+    <div className="resume-grid skills-grid">
+      {skillCategories.map(({ title, skills }, index) => {
+        const Icon = skillIcons[index];
+        return (
+          <article key={title} className="resume-panel">
+            <Icon className="panel-icon" size={22} aria-hidden="true" />
+            <h3>{title}</h3>
+            <ul className="skill-tags">
+              {skills.map((skill) => <li key={skill}>{skill}</li>)}
+            </ul>
+          </article>
+        );
+      })}
+    </div>
+  </section>
+);
 
 export default SkillsSection;
