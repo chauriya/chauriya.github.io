@@ -1,6 +1,6 @@
 # Gaurav Chauriya’s Portfolio
 
-A React and TypeScript portfolio built with Vite and Tailwind CSS. The downloadable résumé lives in `public/`.
+A React and TypeScript portfolio built with Vite and Tailwind CSS. The downloadable resume lives in `public/`.
 
 ## Local development
 

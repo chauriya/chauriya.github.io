@@ -23,7 +23,7 @@ const Index = () => (
           <span className="brand-mark" aria-hidden="true">GC</span>
           <span>Gaurav Chauriya</span>
         </a>
-        <nav className="nav-links" aria-label="Résumé sections">
+        <nav className="nav-links" aria-label="Resume sections">
           {navigation.map(({ id, label }) => <a key={id} href={`#${id}`}>{label}</a>)}
         </nav>
         <a className="nav-contact" href="mailto:chauriyagaurav@gmail.com">
