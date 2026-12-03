@@ -1,4 +1,4 @@
-import { Card } from "@/components/ui/card";
+import { Sparkles } from "lucide-react";
 
 const entries = [
   {
@@ -20,19 +20,18 @@ const entries = [
 ];
 
 const AIEngineeringSection = () => (
-  <section className="bg-gradient-secondary py-16">
-    <div className="container mx-auto max-w-4xl px-4">
-      <h2 className="mb-8 text-center text-3xl font-bold text-primary">AI Engineering &amp; Personal Project</h2>
-      <div className="grid gap-6 md:grid-cols-2">
-        {entries.map(({ heading, details }) => (
-          <Card key={heading} className="break-inside-avoid p-6 shadow-soft">
-            <h3 className="text-lg font-semibold text-primary">{heading}</h3>
-            <ul className="mt-3 list-disc space-y-2 pl-5 text-sm leading-relaxed text-muted-foreground">
-              {details.map((detail) => <li key={detail}>{detail}</li>)}
-            </ul>
-          </Card>
-        ))}
-      </div>
+  <section id="ai-engineering" className="resume-section" aria-labelledby="ai-title">
+    <h2 id="ai-title">AI Engineering &amp; Personal Project</h2>
+    <div className="resume-grid">
+      {entries.map(({ heading, details }) => (
+        <article key={heading} className="resume-panel ai-panel">
+          <Sparkles className="panel-icon" size={22} aria-hidden="true" />
+          <h3>{heading}</h3>
+          <ul className="resume-list">
+            {details.map((detail) => <li key={detail}>{detail}</li>)}
+          </ul>
+        </article>
+      ))}
     </div>
   </section>
 );
