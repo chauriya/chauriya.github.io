@@ -5,9 +5,9 @@ const ResumeHeader = () => (
   <section id="top" className="resume-hero" aria-labelledby="hero-title">
     <div className="resume-shell hero-layout">
       <div className="hero-copy">
-        <p className="eyebrow"><span aria-hidden="true" /> Software Engineer</p>
+        <p className="eyebrow"><span aria-hidden="true" /> Senior Software Engineer</p>
         <h1 id="hero-title">Gaurav Satish<br /><span>Chauriya</span></h1>
-        <p className="hero-subtitle">Full-Stack &amp; AI-Driven Engineering</p>
+        <p className="hero-subtitle">Frontend · Node.js Backend · Full-Stack<br />AI-Driven Engineering</p>
         <div className="hero-actions">
           <a className="resume-button resume-button-primary" href="#experience">View experience</a>
           <a className="resume-button" href={`${import.meta.env.BASE_URL}Gaurav_Satish_Chauriya_Resume.pdf`} download>
@@ -27,7 +27,7 @@ const ResumeHeader = () => (
         <img src={profileImage} alt="Gaurav Satish Chauriya" width="1024" height="1536" fetchPriority="high" />
         <div className="portrait-caption">
           <span className="portrait-mark" aria-hidden="true">GC</span>
-          <div><strong>Gaurav Satish Chauriya</strong><span>SDE III at LivePerson</span></div>
+          <div><strong>Gaurav Satish Chauriya</strong><span>Senior &amp; Lead Engineering Experience</span></div>
         </div>
       </div>
     </div>
