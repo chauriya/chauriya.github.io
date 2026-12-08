@@ -4,24 +4,22 @@ const entries = [
   {
     heading: "Personal AI-powered application",
     details: [
-      "Built a personal project bringing together practical AI engineering capabilities and integrations.",
-      "Integrated LLM APIs/models including OpenAI and Gemini, based on the project’s use cases.",
-      "Used Supabase as a vector database component and n8n to orchestrate AI-enabled workflows.",
-      "Applied the same AI-assisted development approach used professionally, including Claude Code, MCP and task-specific skills."
+      "Integrated OpenAI and Gemini models into a personal application.",
+      "Used Supabase for vector storage and n8n to orchestrate workflows."
     ]
   },
   {
     heading: "AI-assisted software delivery workflow",
     details: [
-      "Use Claude Code with MCP and specialized skills to interpret Jira requirements, implement changes, create tests, perform local code reviews, and assist with Git commit and GitLab merge-request preparation.",
-      "Use GitLab Duo as an additional review aid during merge-request workflows."
+      "Use Claude Code with MCP and task-specific skills to turn Jira requirements into code changes, draft tests, and review changes locally.",
+      "Use GitLab Duo to assist with merge request reviews."
     ]
   }
 ];
 
 const AIEngineeringSection = () => (
   <section id="ai-engineering" className="resume-section" aria-labelledby="ai-title">
-    <h2 id="ai-title">AI Engineering &amp; Personal Project</h2>
+    <h2 id="ai-title">AI-Driven Engineering</h2>
     <div className="resume-grid">
       {entries.map(({ heading, details }) => (
         <article key={heading} className="resume-panel ai-panel">

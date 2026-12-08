@@ -1,31 +1,15 @@
 const coreStrengths = [
   {
-    title: "Engineering leadership",
-    description: "Technical guidance, code reviews, mentoring, sprint ceremonies"
+    title: "Frontend engineering",
+    description: "Built Vue workflows for Syntrix and React workflows for Data Transporter. Developed reusable UI components and connected multi-tenant features to backend APIs."
   },
   {
-    title: "Backend & APIs",
-    description: "Node.js, NestJS, Express.js, REST, GraphQL, microservices"
+    title: "Backend engineering",
+    description: "Built Node.js APIs and microservices and integrated GraphQL, authentication, and access control for multi-tenant applications. Migrated six services to Kubernetes on GCP and resolved production incidents."
   },
   {
-    title: "Frontend",
-    description: "JavaScript, TypeScript, React, Vue"
-  },
-  {
-    title: "AI-enabled engineering",
-    description: "Claude Code, MCP, task-specific skills, GitLab Duo, LLM integrations"
-  },
-  {
-    title: "AI application building",
-    description: "OpenAI, Gemini models; Supabase vector database; n8n workflows"
-  },
-  {
-    title: "Cloud & platform",
-    description: "GCP, Azure, Docker, Kubernetes, Helm"
-  },
-  {
-    title: "Quality & delivery",
-    description: "Jest, Playwright, automated testing, CI/CD, GitLab, deployment and service maintenance"
+    title: "Technical leadership",
+    description: "Led hands-on development, mentored engineers, and worked with QA on testing and release readiness."
   }
 ];
 
@@ -34,9 +18,9 @@ const ProfileSection = () => (
     <h2 id="about-title">About Me</h2>
     <div className="about-layout">
       <div className="about-copy">
-        <p>Hi, I’m Gaurav. I’m a full-stack software engineer with over 13 years of experience building web applications and backend services. I do most of my work in the JavaScript ecosystem, from building APIs with Node.js to developing the interfaces that use them.</p>
-        <p>I enjoy working through technical decisions with teammates, mentoring junior engineers, and making the code easier for the next person to pick up. At LivePerson, I get to follow that work all the way from implementation and testing to keeping services running in production.</p>
-        <p>I’m also curious about where AI fits into everyday engineering. At work, I use tools like Claude Code to help write tests and review changes. In my own projects, I’ve experimented with connecting language models to data and automating workflows with Supabase and n8n.</p>
+        <p>I’m a senior software engineer with 13+ years of experience building enterprise web applications. I’ve led development teams while staying hands-on with React and Vue interfaces, Node.js services, and the integrations that connect them.</p>
+        <p>At LivePerson, I developed eight applications spanning frontend workflows and service integrations. I also supported biweekly releases across three production environments and automated integration test runs in GitLab CI.</p>
+        <p>I use AI tools to support implementation, testing, and code review. In personal projects, I’ve connected language models to application data and automated workflows.</p>
       </div>
       <div className="resume-panel strengths-panel">
         <h3>Core Strengths</h3>

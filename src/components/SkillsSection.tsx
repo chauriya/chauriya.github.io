@@ -2,74 +2,32 @@ import { Blocks, Cloud, Database, Network, Sparkles, Terminal } from "lucide-rea
 
 const skillCategories = [
   {
-    title: "Languages & runtime",
-    skills: [
-      "JavaScript",
-      "TypeScript",
-      "Node.js"
-    ]
+    title: "Frontend",
+    skills: ["React", "Vue.js", "Next.js", "Angular", "TypeScript", "JavaScript", "HTML5", "CSS3", "Responsive UI", "Reusable components", "UI state management"]
   },
   {
-    title: "Frameworks",
-    skills: [
-      "NestJS",
-      "Express.js",
-      "React",
-      "Vue",
-      "Next.js"
-    ]
-  },
-  {
-    title: "AI & automation",
-    skills: [
-      "Claude Code",
-      "MCP",
-      "GitLab Duo",
-      "LLM API integration",
-      "Grok",
-      "OpenAI",
-      "Gemini",
-      "n8n"
-    ]
+    title: "Backend & integration",
+    skills: ["Node.js", "NestJS", "Express.js", "REST APIs", "GraphQL", "Microservices", "Kafka", "WebSockets"]
   },
   {
     title: "Data",
-    skills: [
-      "Supabase Vector Database",
-      "PostgreSQL",
-      "MongoDB",
-      "MySQL",
-      "Redis"
-    ]
+    skills: ["PostgreSQL", "MongoDB", "MySQL", "Redis", "Supabase vector storage"]
   },
   {
-    title: "Cloud & DevOps",
-    skills: [
-      "GCP",
-      "Azure",
-      "Docker",
-      "Kubernetes",
-      "Helm",
-      "CI/CD",
-      "GitLab"
-    ]
+    title: "Cloud & platform",
+    skills: ["GCP", "GKE", "Docker", "Kubernetes", "Helm", "Istio"]
   },
   {
-    title: "Architecture & practices",
-    skills: [
-      "Microservices",
-      "REST APIs",
-      "GraphQL",
-      "Jest",
-      "Playwright",
-      "Automated testing",
-      "Code review",
-      "Agile/Scrum"
-    ]
+    title: "Testing & delivery",
+    skills: ["Jest", "Integration testing", "Frontend testing", "GitLab CI/CD", "Code review", "Incident response", "Release planning"]
+  },
+  {
+    title: "AI & automation",
+    skills: ["Claude Code", "MCP", "GitLab Duo", "LLM API integration", "OpenAI", "Gemini", "n8n"]
   }
 ];
 
-const skillIcons = [Terminal, Blocks, Sparkles, Database, Cloud, Network];
+const skillIcons = [Blocks, Network, Database, Cloud, Terminal, Sparkles];
 
 const SkillsSection = () => (
   <section id="skills" className="resume-section" aria-labelledby="skills-title">
