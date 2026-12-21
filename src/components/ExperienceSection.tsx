@@ -6,11 +6,11 @@ const featuredRole = {
   period: "December 2023 – December 2026",
   headline: "Enterprise applications and cloud delivery",
   highlights: [
-    "Developed eight enterprise applications, including Syntrix in Vue and Data Transporter in React. Built component-based workflows and connected them to backend APIs.",
+    "Developed eight enterprise applications, including Syntrix in Vue and Data Transporter in React. Contributed to Data Transporter's Python worker and its FastAPI integration.",
     "Migrated six services to Kubernetes on GCP using Helm and Istio, and resolved production issues across applications and infrastructure.",
-    "Supported biweekly releases across three production environments and automated integration test runs in GitLab CI."
+    "Supported biweekly releases across three production environments. Automated Syntrix integration tests in GitLab CI so each run could set up Couchbase on demand."
   ],
-  technologies: ["React", "Vue.js", "TypeScript", "Kubernetes", "GCP", "GitLab CI/CD"]
+  technologies: ["React", "Vue.js", "TypeScript", "Python", "FastAPI", "Kubernetes", "GCP", "GitLab CI/CD"]
 };
 
 const previousRoles = [

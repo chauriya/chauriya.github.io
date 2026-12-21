@@ -7,7 +7,7 @@ const ResumeHeader = () => (
       <div className="hero-copy">
         <p className="eyebrow"><span aria-hidden="true" /> Senior Software Engineer</p>
         <h1 id="hero-title">Gaurav Satish<br /><span>Chauriya</span></h1>
-        <p className="hero-subtitle">Frontend · Node.js Backend · Full-Stack<br />AI-Driven Engineering</p>
+        <p className="hero-subtitle">Frontend · Node.js / Python Backend · Full-Stack<br />AI-Driven Engineering</p>
         <div className="hero-actions">
           <a className="resume-button resume-button-primary" href="#experience">View experience</a>
           <a className="resume-button" href={`${import.meta.env.BASE_URL}Gaurav_Satish_Chauriya_Resume.pdf`} download>

@@ -9,7 +9,7 @@ const coreStrengths = [
   },
   {
     title: "Technical leadership",
-    description: "Led hands-on development, mentored engineers, and worked with QA on testing and release readiness."
+    description: "Led technical reviews, mentored engineers, and worked with QA to plan tests and prepare releases."
   }
 ];
 
@@ -19,7 +19,7 @@ const ProfileSection = () => (
     <div className="about-layout">
       <div className="about-copy">
         <p>I’m a senior software engineer with 13+ years of experience building enterprise web applications. I’ve led development teams while staying hands-on with React and Vue interfaces, Node.js services, and the integrations that connect them.</p>
-        <p>At LivePerson, I developed eight applications spanning frontend workflows and service integrations. I also supported biweekly releases across three production environments and automated integration test runs in GitLab CI.</p>
+        <p>At LivePerson, I worked with three engineers and a QA specialist to prepare for releases every two weeks across three production environments. I also contributed to a Python service for data transfers.</p>
         <p>I use AI tools to support implementation, testing, and code review. In personal projects, I’ve connected language models to application data and automated workflows.</p>
       </div>
       <div className="resume-panel strengths-panel">

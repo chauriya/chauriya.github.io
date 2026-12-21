@@ -7,11 +7,11 @@ const skillCategories = [
   },
   {
     title: "Backend & integration",
-    skills: ["Node.js", "NestJS", "Express.js", "REST APIs", "GraphQL", "Microservices", "Kafka", "WebSockets"]
+    skills: ["Node.js", "NestJS", "Express.js", "Python", "FastAPI", "REST APIs", "GraphQL", "Microservices", "Kafka", "WebSockets"]
   },
   {
     title: "Data",
-    skills: ["PostgreSQL", "MongoDB", "MySQL", "Redis", "Supabase vector storage"]
+    skills: ["PostgreSQL", "MongoDB", "MySQL", "Couchbase", "Redis", "Supabase vector storage"]
   },
   {
     title: "Cloud & platform",
